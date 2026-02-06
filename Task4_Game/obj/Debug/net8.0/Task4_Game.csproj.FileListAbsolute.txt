@@ -1,0 +1,14 @@
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\bin\Debug\net8.0\Task4_Game.exe
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\bin\Debug\net8.0\Task4_Game.deps.json
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\bin\Debug\net8.0\Task4_Game.runtimeconfig.json
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\bin\Debug\net8.0\Task4_Game.dll
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\bin\Debug\net8.0\Task4_Game.pdb
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\obj\Debug\net8.0\Task4_Game.GeneratedMSBuildEditorConfig.editorconfig
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\obj\Debug\net8.0\Task4_Game.AssemblyInfoInputs.cache
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\obj\Debug\net8.0\Task4_Game.AssemblyInfo.cs
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\obj\Debug\net8.0\Task4_Game.csproj.CoreCompileInputs.cache
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\obj\Debug\net8.0\Task4_Game.dll
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\obj\Debug\net8.0\refint\Task4_Game.dll
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\obj\Debug\net8.0\Task4_Game.pdb
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\obj\Debug\net8.0\Task4_Game.genruntimeconfig.cache
+D:\C# Lessons\NEW_HOMEWORK!!!!!!!!!!!!!!!!!!!\Task4\Task4_Game\obj\Debug\net8.0\ref\Task4_Game.dll
